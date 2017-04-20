@@ -1,3 +1,0 @@
-dojo
-
-[rules](rules)
